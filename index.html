@@ -2,13 +2,39 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Interactive GI emergency and chronic disease learning platform" />
-    <meta name="theme-color" content="#0f172a" />
-    <title>GI Master - Learn GI Emergencies & Chronic Care</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>GI Master — Evidence-Based GI & Liver Mastery</title>
+    <meta
+      name="description"
+      content="Interactive, guideline-current training in GI bleeding, pancreatitis, H. pylori & ulcers, IBD, liver failure and biliary disease — calculators, cases, spaced-repetition flashcards and a cited question bank."
+    />
+    <meta name="theme-color" content="#0b1220" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="GI Master — Evidence-Based GI & Liver Mastery" />
+    <meta
+      property="og:description"
+      content="Master GI emergencies and chronic GI/liver disease with interactive calculators, case simulations and a cited question bank."
+    />
+    <meta property="og:image" content="/pwa-512x512.png" />
+    <script>
+      // Apply the saved theme before first paint to avoid a light/dark flash.
+      (function () {
+        try {
+          var saved = JSON.parse(localStorage.getItem('gi-master-settings') || '{}');
+          var pref = (saved.state && saved.state.theme) || 'system';
+          var dark = pref === 'dark' || (pref === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.classList.toggle('dark', dark);
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
   </head>
   <body>
+    <noscript>GI Master needs JavaScript enabled.</noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
