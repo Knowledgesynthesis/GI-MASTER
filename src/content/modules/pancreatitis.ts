@@ -113,7 +113,7 @@ const content: ModuleContent = {
         {
           type: 'list',
           items: [
-            '**Feed early by mouth** — a low-fat solid diet as soon as pain allows, usually within 24 h. No need to wait for normal lipase or zero pain. [@acg2024ap,iap2025]',
+            '**Feed early by mouth** — a low-fat solid diet within 24–48 h, as soon as it is tolerated. No need to wait for normal lipase or zero pain. [@acg2024ap,iap2025]',
             'If oral intake fails, use **enteral** feeding (a nasogastric tube is as good as nasojejunal) rather than parenteral nutrition. [@acg2024ap]',
             'Treat pain properly — opioids are acceptable.',
             '**No prophylactic antibiotics**, even in severe or necrotizing pancreatitis. [@acg2024ap,iap2025]',
