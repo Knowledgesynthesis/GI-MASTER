@@ -119,7 +119,7 @@ export function BiliaryMap() {
       </div>
       <div key={s.id} className="animate-fade-up space-y-3">
         <p className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">{s.label}</p>
-        <h4 className="text-xl font-bold">{s.syndrome}</h4>
+        <p className="text-xl font-bold">{s.syndrome}</p>
         <dl className="space-y-3 text-[15px] leading-relaxed">
           {(
             [

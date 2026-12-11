@@ -607,7 +607,7 @@ export function CirrhosisStages() {
           <button key={st.name} type="button" onClick={() => setI(k)} aria-pressed={i === k} className="relative flex flex-col items-center gap-2 text-center">
             <span
               className={cn(
-                'z-10 grid h-10 w-10 place-items-center rounded-full border-4 border-card text-sm font-bold text-white transition',
+                'z-10 grid h-10 w-10 place-items-center rounded-full border-4 border-card text-sm font-bold text-slate-950 transition',
                 TONES[st.tone].bar,
                 i === k ? 'scale-110 shadow-lg ring-4 ring-primary/25' : 'opacity-80',
               )}

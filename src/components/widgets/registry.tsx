@@ -90,7 +90,7 @@ class WidgetBoundary extends Component<{ children: ReactNode }, { failed: boolea
 }
 
 export function Widget({ id }: { id: string }) {
-  if (!isToolId(id)) return <p className="text-sm text-rose-600">Unknown tool: {id}</p>;
+  if (!isToolId(id)) return <p className="text-sm text-rose-700 dark:text-rose-400">Unknown tool: {id}</p>;
   const C = WIDGETS[id];
   return (
     <WidgetBoundary>

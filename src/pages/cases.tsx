@@ -59,7 +59,7 @@ export default function CasesPage() {
                 <div className="mt-auto flex items-center justify-between text-sm">
                   <span className="text-muted-foreground">{c.stages.length} decisions</span>
                   {rec ? (
-                    <span className="flex items-center gap-1 font-medium text-emerald-600 dark:text-emerald-400">
+                    <span className="flex items-center gap-1 font-medium text-emerald-700 dark:text-emerald-400">
                       <CheckCircle2 className="h-4 w-4" /> Best {rec.best}/{rec.total}
                     </span>
                   ) : (

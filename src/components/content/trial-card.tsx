@@ -11,7 +11,7 @@ export function TrialCards({ ids }: { ids: string[] }) {
           <div className="flex items-center gap-2 text-xs font-semibold tracking-wide text-emerald-700 uppercase dark:text-emerald-400">
             <FlaskConical className="h-4 w-4" aria-hidden /> Landmark trial · {t.year}
           </div>
-          <h4 className="mt-1.5 font-semibold">{t.name}</h4>
+          <h3 className="mt-1.5 font-semibold">{t.name}</h3>
           <p className="mt-1 text-sm text-muted-foreground">{t.question}</p>
           <p className="mt-2 text-sm leading-relaxed">{t.result}</p>
           <p className="mt-auto pt-3 text-sm font-medium">

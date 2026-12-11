@@ -47,9 +47,9 @@ export function MontrealMap() {
                   type="button"
                   onClick={() => setSel(x.id)}
                   aria-pressed={sel === x.id}
-                  className={cn('rounded-xl border px-3 py-1.5 text-sm font-semibold transition', sel === x.id ? 'border-violet-500 bg-violet-500 text-white' : 'border-border hover:bg-muted')}
+                  className={cn('rounded-xl border px-3 py-1.5 text-sm font-semibold transition', sel === x.id ? 'border-violet-600 bg-violet-600 text-white' : 'border-border hover:bg-muted')}
                 >
-                  {x.code} <span className="font-normal opacity-80">{x.name}</span>
+                  {x.code} <span className="font-normal">{x.name}</span>
                 </button>
               ))}
             </div>

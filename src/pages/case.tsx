@@ -13,9 +13,9 @@ import { Citation } from '@/components/content/citation';
 import { cn, hashString, shuffledOrder } from '@/lib/utils';
 
 const FLAG = {
-  high: 'text-orange-600 dark:text-orange-400',
-  low: 'text-sky-600 dark:text-sky-400',
-  critical: 'text-rose-600 dark:text-rose-400 font-semibold',
+  high: 'text-orange-700 dark:text-orange-400',
+  low: 'text-sky-700 dark:text-sky-400',
+  critical: 'text-rose-700 dark:text-rose-400 font-semibold',
 } as const;
 
 export default function CasePage() {
@@ -136,7 +136,7 @@ export default function CasePage() {
       ) : (
         <div key={stage} className="animate-fade-up space-y-5">
           <div className="flex items-center gap-3">
-            <ProgressBar value={(stage + (choice !== null ? 1 : 0)) / c.stages.length} barClass={a.solid} />
+            <ProgressBar value={(stage + (choice !== null ? 1 : 0)) / c.stages.length} barClass={a.solid} label="Case progress" />
             <span className="text-sm whitespace-nowrap text-muted-foreground tabular">
               Step {stage + 1}/{c.stages.length}
             </span>

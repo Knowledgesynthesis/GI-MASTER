@@ -219,7 +219,7 @@ export function UpperOrLower() {
                 checked={!!on[f.id]}
                 onChange={(v) => setOn((p) => ({ ...p, [f.id]: v }))}
                 label={f.label}
-                points={<span className={f.lr < 1 ? 'text-emerald-600' : 'text-rose-600'}>LR {f.lr}</span>}
+                points={<span className={f.lr < 1 ? 'text-emerald-700 dark:text-emerald-400' : 'text-rose-700 dark:text-rose-400'}>LR {f.lr}</span>}
               />
             ))}
           </div>

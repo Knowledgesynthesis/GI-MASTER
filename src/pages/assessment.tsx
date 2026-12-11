@@ -110,7 +110,7 @@ function Quiz({ questions, initial }: { questions: Question[]; initial: ModuleId
                 >
                   <span className="h-2.5 w-2.5 rounded-full" style={{ background: ACCENTS[mm.accent].hex }} aria-hidden />
                   {mm.short}
-                  <span className="text-xs opacity-60 tabular">{n}</span>
+                  <span className="text-xs tabular">{n}</span>
                 </button>
               );
             })}
@@ -230,7 +230,7 @@ function Run({ session, onExit, onRetry }: { session: Session; onExit: () => voi
         <button type="button" onClick={onExit} className="text-sm text-muted-foreground hover:text-foreground">
           Exit
         </button>
-        <ProgressBar value={(idx + (answered ? 1 : 0)) / questions.length} />
+        <ProgressBar value={(idx + (answered ? 1 : 0)) / questions.length} label="Quiz progress" />
         <span className="text-sm whitespace-nowrap text-muted-foreground tabular">
           {idx + 1}/{questions.length}
           {mode === 'tutor' && <span className="ml-2 font-medium text-foreground">· {score} ✓</span>}
@@ -283,7 +283,7 @@ function Run({ session, onExit, onRetry }: { session: Session; onExit: () => voi
         </div>
         {revealed && (
           <div className="animate-fade-up mt-5 rounded-2xl border border-border bg-card p-4">
-            <p className={cn('font-semibold', answers[idx] === q.answer ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400')}>
+            <p className={cn('font-semibold', answers[idx] === q.answer ? 'text-emerald-700 dark:text-emerald-400' : 'text-rose-700 dark:text-rose-400')}>
               {answers[idx] === q.answer ? 'Correct' : 'Not quite'}
             </p>
             <p className="mt-1 text-[15px] leading-relaxed">
@@ -356,7 +356,7 @@ function Results({
               <Link to={`/modules/${m.slug}`} className="w-20 shrink-0 font-medium hover:underline">
                 {m.short}
               </Link>
-              <ProgressBar value={right / total} barClass={ACCENTS[m.accent].solid} />
+              <ProgressBar value={right / total} barClass={ACCENTS[m.accent].solid} label={`${m.short} score`} />
               <span className="w-12 shrink-0 text-right text-muted-foreground tabular">
                 {right}/{total}
               </span>
@@ -379,7 +379,7 @@ function Results({
                 </summary>
                 <div className="space-y-2 border-t border-border px-4 py-3 text-[15px] leading-relaxed">
                   {!ok && answers[i] !== null && (
-                    <p className="text-rose-600 dark:text-rose-400">
+                    <p className="text-rose-700 dark:text-rose-400">
                       Your answer: <RichText text={q.options[answers[i]!]} />
                     </p>
                   )}

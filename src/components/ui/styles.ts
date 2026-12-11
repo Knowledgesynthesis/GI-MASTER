@@ -74,7 +74,7 @@ export const ACCENTS: Record<
   { text: string; soft: string; border: string; solid: string; gradient: string; ring: string; hex: string; hover: string }
 > = {
   rose: {
-    text: 'text-rose-600 dark:text-rose-400',
+    text: 'text-rose-700 dark:text-rose-400',
     soft: 'bg-rose-500/10',
     border: 'border-rose-500/25',
     solid: 'bg-rose-500',
@@ -84,7 +84,7 @@ export const ACCENTS: Record<
     hover: 'hover:border-rose-500/50',
   },
   orange: {
-    text: 'text-orange-600 dark:text-orange-400',
+    text: 'text-orange-700 dark:text-orange-400',
     soft: 'bg-orange-500/10',
     border: 'border-orange-500/25',
     solid: 'bg-orange-500',
@@ -94,7 +94,7 @@ export const ACCENTS: Record<
     hover: 'hover:border-orange-500/50',
   },
   amber: {
-    text: 'text-amber-600 dark:text-amber-400',
+    text: 'text-amber-700 dark:text-amber-400',
     soft: 'bg-amber-500/10',
     border: 'border-amber-500/25',
     solid: 'bg-amber-500',
@@ -114,7 +114,7 @@ export const ACCENTS: Record<
     hover: 'hover:border-lime-500/50',
   },
   teal: {
-    text: 'text-teal-600 dark:text-teal-400',
+    text: 'text-teal-700 dark:text-teal-400',
     soft: 'bg-teal-500/10',
     border: 'border-teal-500/25',
     solid: 'bg-teal-500',
@@ -124,7 +124,7 @@ export const ACCENTS: Record<
     hover: 'hover:border-teal-500/50',
   },
   sky: {
-    text: 'text-sky-600 dark:text-sky-400',
+    text: 'text-sky-700 dark:text-sky-400',
     soft: 'bg-sky-500/10',
     border: 'border-sky-500/25',
     solid: 'bg-sky-500',
@@ -134,7 +134,7 @@ export const ACCENTS: Record<
     hover: 'hover:border-sky-500/50',
   },
   violet: {
-    text: 'text-violet-600 dark:text-violet-400',
+    text: 'text-violet-700 dark:text-violet-400',
     soft: 'bg-violet-500/10',
     border: 'border-violet-500/25',
     solid: 'bg-violet-500',

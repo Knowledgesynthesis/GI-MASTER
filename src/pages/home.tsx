@@ -107,7 +107,7 @@ export default function HomePage() {
               <p className="mt-2 font-semibold leading-snug">{sel.title}</p>
               <p className="mt-1 text-sm text-muted-foreground">{sel.tagline}</p>
               <div className="mt-3 flex items-center gap-2">
-                <ProgressBar value={doneOf(sel.id) / sel.sectionCount} barClass={selA.solid} />
+                <ProgressBar value={doneOf(sel.id) / sel.sectionCount} barClass={selA.solid} label={`${sel.short} progress`} />
                 <span className="text-xs text-muted-foreground tabular">
                   {doneOf(sel.id)}/{sel.sectionCount}
                 </span>
@@ -128,7 +128,7 @@ export default function HomePage() {
           </h2>
           <div className="grid gap-3 sm:grid-cols-3">
             <Link to="/flashcards" className="group flex items-center gap-4 rounded-2xl border border-border bg-card p-4 transition hover:shadow-lg">
-              <span className="grid h-12 w-12 place-items-center rounded-2xl bg-violet-500/10 text-violet-600 dark:text-violet-400">
+              <span className="grid h-12 w-12 place-items-center rounded-2xl bg-violet-500/10 text-violet-700 dark:text-violet-400">
                 <Layers className="h-6 w-6" />
               </span>
               <div>
@@ -140,7 +140,7 @@ export default function HomePage() {
               </div>
             </Link>
             <Link to="/assessment" className="group flex items-center gap-4 rounded-2xl border border-border bg-card p-4 transition hover:shadow-lg">
-              <span className="grid h-12 w-12 place-items-center rounded-2xl bg-sky-500/10 text-sky-600 dark:text-sky-400">
+              <span className="grid h-12 w-12 place-items-center rounded-2xl bg-sky-500/10 text-sky-700 dark:text-sky-400">
                 <GraduationCap className="h-6 w-6" />
               </span>
               <div>

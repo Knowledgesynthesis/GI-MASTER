@@ -32,7 +32,7 @@ export function FilterChips<T extends string>({
           >
             {o.dot && <span className="h-2 w-2 rounded-full" style={{ background: o.dot }} aria-hidden />}
             {o.label}
-            {o.count !== undefined && <span className={cn('text-xs tabular', active ? 'opacity-70' : 'opacity-60')}>{o.count}</span>}
+            {o.count !== undefined && <span className={cn('text-xs tabular', active && 'opacity-80')}>{o.count}</span>}
           </button>
         );
       })}

@@ -106,7 +106,7 @@ function Deck({ cards }: { cards: Flashcard[] }) {
           <button type="button" onClick={() => setQueue(null)} className="text-sm text-muted-foreground hover:text-foreground">
             End
           </button>
-          <ProgressBar value={pos / queue.length} />
+          <ProgressBar value={pos / queue.length} label="Session progress" />
           <span className="text-sm whitespace-nowrap text-muted-foreground tabular">
             {pos + 1}/{queue.length}
           </span>
@@ -139,9 +139,9 @@ function Deck({ cards }: { cards: Flashcard[] }) {
         <div className={cn('mt-4 grid grid-cols-3 gap-2 transition', !flipped && 'pointer-events-none opacity-0')} aria-hidden={!flipped}>
           {(
             [
-              { g: 'again', label: 'Again', sub: '<10 min', cls: 'border-rose-500/40 hover:bg-rose-500/10 text-rose-600 dark:text-rose-400' },
-              { g: 'good', label: 'Good', sub: `${INTERVALS[Math.min(4, st?.box ?? 0)]} d`, cls: 'border-emerald-500/40 hover:bg-emerald-500/10 text-emerald-600 dark:text-emerald-400' },
-              { g: 'easy', label: 'Easy', sub: `${INTERVALS[Math.min(4, (st?.box ?? 0) + 1)]} d`, cls: 'border-sky-500/40 hover:bg-sky-500/10 text-sky-600 dark:text-sky-400' },
+              { g: 'again', label: 'Again', sub: '<10 min', cls: 'border-rose-500/40 hover:bg-rose-500/10 text-rose-700 dark:text-rose-400' },
+              { g: 'good', label: 'Good', sub: `${INTERVALS[Math.min(4, st?.box ?? 0)]} d`, cls: 'border-emerald-500/40 hover:bg-emerald-500/10 text-emerald-700 dark:text-emerald-400' },
+              { g: 'easy', label: 'Easy', sub: `${INTERVALS[Math.min(4, (st?.box ?? 0) + 1)]} d`, cls: 'border-sky-500/40 hover:bg-sky-500/10 text-sky-700 dark:text-sky-400' },
             ] as const
           ).map((b, i) => (
             <button key={b.g} type="button" tabIndex={flipped ? 0 : -1} onClick={() => rate(b.g)} className={cn('rounded-2xl border bg-card py-3 font-semibold transition', b.cls)}>

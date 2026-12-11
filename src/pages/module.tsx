@@ -93,7 +93,7 @@ export default function ModulePage() {
                 </span>
               </div>
               <div className="mt-5 flex max-w-md items-center gap-3">
-                <ProgressBar value={done / content.sections.length} barClass={a.solid} />
+                <ProgressBar value={done / content.sections.length} barClass={a.solid} label="Sections understood" />
                 <span className="text-sm font-medium whitespace-nowrap tabular">
                   {done}/{content.sections.length}
                 </span>

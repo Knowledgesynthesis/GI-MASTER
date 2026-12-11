@@ -142,7 +142,7 @@ export default function SettingsPage() {
               </Button>
             )}
             {msg && (
-              <p role="status" className={msg.ok ? 'w-full text-sm text-emerald-600 dark:text-emerald-400' : 'w-full text-sm text-rose-600 dark:text-rose-400'}>
+              <p role="status" className={msg.ok ? 'w-full text-sm text-emerald-700 dark:text-emerald-400' : 'w-full text-sm text-rose-700 dark:text-rose-400'}>
                 {msg.text}
               </p>
             )}

@@ -1,12 +1,13 @@
 import type { ReactNode } from 'react';
 import { clamp, cn } from '@/lib/utils';
 
-export function ProgressBar({ value, className, barClass }: { value: number; className?: string; barClass?: string }) {
+export function ProgressBar({ value, className, barClass, label = 'Progress' }: { value: number; className?: string; barClass?: string; label?: string }) {
   const v = clamp(Number.isFinite(value) ? value : 0, 0, 1);
   return (
     <div
       className={cn('h-2 w-full overflow-hidden rounded-full bg-muted', className)}
       role="progressbar"
+      aria-label={label}
       aria-valuemin={0}
       aria-valuemax={100}
       aria-valuenow={Math.round(v * 100)}
