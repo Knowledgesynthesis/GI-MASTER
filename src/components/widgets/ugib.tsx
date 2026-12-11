@@ -190,8 +190,7 @@ const FINDINGS = [
   { id: 'melenaExam', label: 'Melena on rectal examination', lr: 25 },
   { id: 'ngBlood', label: 'Blood or coffee grounds in a nasogastric aspirate', lr: 9.6 },
   { id: 'bunCr', label: 'BUN:creatinine ratio >30', lr: 7.5 },
-  { id: 'priorUgib', label: 'Previous upper GI bleed', lr: 6.2 },
-  { id: 'melenaHx', label: 'Patient reports black stools', lr: 5.5 },
+  { id: 'melenaHx', label: 'Patient reports black stools', lr: 5.5, shown: '5.1–5.9' },
   { id: 'clots', label: 'Blood clots in the stool', lr: 0.05 },
 ] as const;
 
@@ -219,7 +218,7 @@ export function UpperOrLower() {
                 checked={!!on[f.id]}
                 onChange={(v) => setOn((p) => ({ ...p, [f.id]: v }))}
                 label={f.label}
-                points={<span className={f.lr < 1 ? 'text-emerald-700 dark:text-emerald-400' : 'text-rose-700 dark:text-rose-400'}>LR {f.lr}</span>}
+                points={<span className={f.lr < 1 ? 'text-emerald-700 dark:text-emerald-400' : 'text-rose-700 dark:text-rose-400'}>LR {'shown' in f ? f.shown : f.lr}</span>}
               />
             ))}
           </div>

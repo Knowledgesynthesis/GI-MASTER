@@ -73,7 +73,7 @@ export function LgibPathway() {
 const LADDER = [
   { name: 'Tagged red-cell scintigraphy', lo: 0.05, hi: 0.1, note: 'Most sensitive and can catch intermittent bleeding over hours — but localizes poorly and is rarely available out of hours.' },
   { name: 'CT angiography', lo: 0.3, hi: 0.5, note: 'First test for ongoing, hemodynamically significant bleeding: fast, localizes, and maps the vessel for embolization.' },
-  { name: 'Catheter angiography', lo: 0.5, hi: 1.0, note: 'Therapeutic (super-selective embolization). Go within 90 minutes of a positive CTA.' },
+  { name: 'Catheter angiography', lo: 0.5, hi: 1.0, note: 'Therapeutic (super-selective embolization). Highest yield within 90 minutes of a positive CTA.' },
 ] as const;
 
 export function BleedImaging() {

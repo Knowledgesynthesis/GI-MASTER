@@ -132,7 +132,7 @@ export const TREES: Record<string, DecisionTree> = {
         ],
       },
       tae: {
-        text: 'Catheter angiography and embolization — ideally within 90 minutes of a positive CTA.',
+        text: 'Catheter angiography and embolization as soon as possible — done within 90 minutes of a positive CTA, it is far more likely to find and treat the bleeding point.',
         detail: 'Super-selective embolization has a low ischemia risk. Surgery only if angiographic and endoscopic options fail. [@acg2023lgib]',
         tone: 'critical',
       },
