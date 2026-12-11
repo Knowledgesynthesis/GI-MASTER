@@ -176,15 +176,15 @@ function Deck({ cards }: { cards: Flashcard[] }) {
       <div className="rounded-3xl border border-border bg-card p-6">
         <div className="grid grid-cols-3 gap-3 text-center">
           <div>
-            <p className="text-3xl font-bold text-rose-500 tabular">{due.length}</p>
+            <p className="text-3xl font-bold text-rose-700 tabular dark:text-rose-400">{due.length}</p>
             <p className="text-xs text-muted-foreground">due now</p>
           </div>
           <div>
-            <p className="text-3xl font-bold text-sky-500 tabular">{fresh.length}</p>
+            <p className="text-3xl font-bold text-sky-700 tabular dark:text-sky-400">{fresh.length}</p>
             <p className="text-xs text-muted-foreground">new</p>
           </div>
           <div>
-            <p className="text-3xl font-bold text-emerald-500 tabular">{mastered}</p>
+            <p className="text-3xl font-bold text-emerald-700 tabular dark:text-emerald-400">{mastered}</p>
             <p className="text-xs text-muted-foreground">mastered (box 4–5)</p>
           </div>
         </div>

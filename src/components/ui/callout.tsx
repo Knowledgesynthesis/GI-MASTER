@@ -6,7 +6,7 @@ export type CalloutTone = 'pearl' | 'pitfall' | 'action' | 'evidence' | 'myth' |
 
 const STYLES: Record<CalloutTone, { icon: typeof Info; label: string; cls: string; iconCls: string }> = {
   pearl: { icon: Lightbulb, label: 'Pearl', cls: 'border-sky-500/30 bg-sky-500/[0.07]', iconCls: 'text-sky-700 dark:text-sky-400' },
-  pitfall: { icon: TriangleAlert, label: 'Pitfall', cls: 'border-amber-500/35 bg-amber-500/[0.08]', iconCls: 'text-amber-700 dark:text-amber-400' },
+  pitfall: { icon: TriangleAlert, label: 'Pitfall', cls: 'border-amber-500/35 bg-amber-500/[0.08]', iconCls: 'text-amber-800 dark:text-amber-400' },
   action: { icon: Zap, label: 'Do this', cls: 'border-indigo-500/30 bg-indigo-500/[0.07]', iconCls: 'text-indigo-600 dark:text-indigo-400' },
   evidence: { icon: BookOpenCheck, label: 'Evidence', cls: 'border-emerald-500/30 bg-emerald-500/[0.07]', iconCls: 'text-emerald-700 dark:text-emerald-400' },
   myth: { icon: Ban, label: 'Outdated', cls: 'border-rose-500/30 bg-rose-500/[0.07]', iconCls: 'text-rose-700 dark:text-rose-400' },

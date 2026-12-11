@@ -10,6 +10,7 @@ import { Difficulty } from '@/components/ui/difficulty';
 import { ACCENTS, buttonClass } from '@/components/ui/styles';
 import { RichText } from '@/components/content/rich-text';
 import { Citation } from '@/components/content/citation';
+import { citedIds } from '@/components/content/cite';
 import { cn, hashString, shuffledOrder } from '@/lib/utils';
 
 const FLAG = {
@@ -31,6 +32,8 @@ export default function CasePage() {
   const [finished, setFinished] = useState(false);
 
   const st = c.stages[stage];
+  // Sources already cited inline in the teaching text are not repeated after it.
+  const extraSources = (st.sources ?? []).filter((id) => !citedIds(st.teaching).has(id));
   const order = useMemo(() => (seed === null ? [] : shuffledOrder(st.options.length, seed + hashString(`${c.id}:${stage}`))), [seed, st, c.id, stage]);
 
   const start = () => {
@@ -100,7 +103,7 @@ export default function CasePage() {
             <p className="text-muted-foreground">
               {score === c.stages.length ? 'Flawless management.' : score >= c.stages.length / 2 ? 'Solid — review the steps you missed.' : 'Worth another run after rereading the module.'}
             </p>
-            <div className="mt-2 flex gap-1.5" aria-label="Decision results">
+            <div className="mt-2 flex gap-1.5" role="img" aria-label={`Decisions: ${log.map((ok) => (ok ? 'correct' : 'incorrect')).join(', ')}`}>
               {log.map((ok, i) => (
                 <span key={i} className={cn('grid h-7 w-7 place-items-center rounded-full text-white', ok ? 'bg-emerald-500' : 'bg-rose-500')} title={`Decision ${i + 1}: ${ok ? 'correct' : 'incorrect'}`}>
                   {ok ? <Check className="h-4 w-4" /> : <X className="h-4 w-4" />}
@@ -212,10 +215,10 @@ export default function CasePage() {
                 <p className="text-xs font-semibold tracking-wide text-link uppercase">Teaching point</p>
                 <p className="mt-1 text-[15px] leading-relaxed">
                   <RichText text={st.teaching} />
-                  {st.sources?.length ? (
+                  {extraSources.length ? (
                     <>
                       {' '}
-                      <Citation ids={st.sources} />
+                      <Citation ids={extraSources} />
                     </>
                   ) : null}
                 </p>

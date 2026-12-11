@@ -14,8 +14,8 @@ export function CardHeader({ className, ...props }: ComponentProps<'div'>) {
   return <div className={cn('flex flex-col gap-1 p-5 pb-3', className)} {...props} />;
 }
 
-export function CardTitle({ className, ...props }: ComponentProps<'h3'>) {
-  return <h3 className={cn('text-base font-semibold tracking-tight', className)} {...props} />;
+export function CardTitle({ className, as: Tag = 'h3', ...props }: ComponentProps<'h3'> & { as?: 'h2' | 'h3' }) {
+  return <Tag className={cn('text-base font-semibold tracking-tight', className)} {...props} />;
 }
 
 export function CardBody({ className, ...props }: ComponentProps<'div'>) {

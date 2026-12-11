@@ -38,7 +38,7 @@ export const TONES: Record<Tone, { text: string; soft: string; border: string; b
     dot: 'bg-emerald-500',
   },
   moderate: {
-    text: 'text-amber-700 dark:text-amber-300',
+    text: 'text-amber-800 dark:text-amber-300',
     soft: 'bg-amber-500/10',
     border: 'border-amber-500/30',
     bar: 'bg-amber-500',
@@ -94,7 +94,7 @@ export const ACCENTS: Record<
     hover: 'hover:border-orange-500/50',
   },
   amber: {
-    text: 'text-amber-700 dark:text-amber-400',
+    text: 'text-amber-800 dark:text-amber-400',
     soft: 'bg-amber-500/10',
     border: 'border-amber-500/25',
     solid: 'bg-amber-500',

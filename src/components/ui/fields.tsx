@@ -47,7 +47,7 @@ export function NumberField({ label, value, onChange, unit, hint, placeholder, m
         )}
       </div>
       {(hint || invalid || implausible) && (
-        <p id={`${id}-hint`} className={cn('text-xs', invalid || implausible ? 'text-amber-700 dark:text-amber-400' : 'text-muted-foreground')}>
+        <p id={`${id}-hint`} className={cn('text-xs', invalid || implausible ? 'text-amber-800 dark:text-amber-400' : 'text-muted-foreground')}>
           {invalid ? 'Enter a number.' : implausible ? 'Unusual value — double-check units.' : hint}
         </p>
       )}

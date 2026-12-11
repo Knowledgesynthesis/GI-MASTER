@@ -166,7 +166,8 @@ export function AppShell() {
       </Dialog>
 
       <CommandPalette />
-      <ScrollRestoration />
+      {/* A fresh page load has key "default"; key it by path so one page's scroll position never leaks into another. */}
+      <ScrollRestoration getKey={(location) => (location.key === 'default' ? location.pathname : location.key)} />
     </div>
   );
 }

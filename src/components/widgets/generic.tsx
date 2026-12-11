@@ -12,7 +12,7 @@ import { cn } from '@/lib/utils';
 const VERDICT_STYLE: Record<Verdict, { label: string; cls: string }> = {
   do: { label: 'Order it', cls: 'text-emerald-700 dark:text-emerald-400' },
   avoid: { label: 'Avoid', cls: 'text-rose-700 dark:text-rose-400' },
-  optional: { label: 'Optional', cls: 'text-amber-700 dark:text-amber-400' },
+  optional: { label: 'Optional', cls: 'text-amber-800 dark:text-amber-400' },
 };
 
 export function OrderSetChallenge({ sets }: { sets: OrderSet[] }) {

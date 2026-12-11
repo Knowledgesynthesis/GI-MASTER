@@ -59,7 +59,7 @@ export default function SettingsPage() {
       <div className="space-y-4">
         <Card>
           <CardHeader>
-            <CardTitle>Appearance</CardTitle>
+            <CardTitle as="h2">Appearance</CardTitle>
           </CardHeader>
           <CardBody>
             <Segmented
@@ -76,7 +76,7 @@ export default function SettingsPage() {
         </Card>
         <Card>
           <CardHeader>
-            <CardTitle>Laboratory units</CardTitle>
+            <CardTitle as="h2">Laboratory units</CardTitle>
             <p className="text-sm text-muted-foreground">
               Applies to every calculator. Example: bilirubin {formatLab('bilirubin', 2, 'US')} = {formatLab('bilirubin', 2, 'SI')}; creatinine {formatLab('creatinine', 1.5, 'US')} ={' '}
               {formatLab('creatinine', 1.5, 'SI')}.
@@ -96,7 +96,7 @@ export default function SettingsPage() {
         </Card>
         <Card>
           <CardHeader>
-            <CardTitle>Your progress</CardTitle>
+            <CardTitle as="h2">Your progress</CardTitle>
             <p className="text-sm text-muted-foreground">
               Stored only in this browser: {sections} sections read · {answered} questions answered · {reviewed} flashcards reviewed. Export a backup to move it to another device.
             </p>
@@ -150,7 +150,7 @@ export default function SettingsPage() {
         </Card>
         <Card>
           <CardHeader>
-            <CardTitle>About</CardTitle>
+            <CardTitle as="h2">About</CardTitle>
           </CardHeader>
           <CardBody className="space-y-2 text-sm leading-relaxed text-muted-foreground">
             <p>
